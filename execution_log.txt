@@ -1,0 +1,91 @@
+===== RED WINE =====
+
+Table 2
+                              MR           NN          SVM
+MAD                  0.51 ± 0.00  0.50 ± 0.00  0.45 ± 0.00
+Accuracy T=0.25 (%)   31.3 ± 0.5   32.3 ± 0.6   44.2 ± 0.6
+Accuracy T=0.50 (%)   59.0 ± 0.5   59.5 ± 0.5   63.0 ± 0.5
+Accuracy T=1.00 (%)   88.6 ± 0.3   88.9 ± 0.3   88.6 ± 0.4
+Kappa T=0.50 (%)      32.0 ± 0.7   33.3 ± 0.8   39.8 ± 0.9
+Inputs (mean)                9.8          9.8         10.3
+H (mean)                       -          1.8            -
+log2 gamma (mean)              -            -        -2.80
+
+Table 3: SVM confusion matrix, T=0.5 (rows = actual)
+   3  4    5    6   7  8
+3  0  1    6    3   0  0
+4  0  1   35   17   1  0
+5  0  3  519  153   6  0
+6  0  0  192  401  44  0
+7  0  0   10  102  87  0
+8  0  0    0   11   7  0
+
+Table 3: SVM confusion matrix, T=1.0 (rows = actual)
+   3   4    5    6    7  8
+3  0   1    6    3    0  0
+4  0  14   21   17    1  0
+5  0   0  642   33    6  0
+6  0   0   27  606    4  0
+7  0   0   10   35  154  0
+8  0   0    0   11    6  1
+
+Figure 4: SVM input importance (%)
+alcohol                 19.7
+sulphates               17.5
+volatile acidity        14.7
+citric acid             12.3
+total sulfur dioxide     9.5
+residual sugar           8.3
+density                  5.7
+free sulfur dioxide      4.3
+fixed acidity            3.1
+pH                       2.7
+chlorides                2.1
+
+===== WHITE WINE =====
+
+Table 2
+                              MR           NN          SVM
+MAD                  0.59 ± 0.00  0.58 ± 0.00  0.44 ± 0.00
+Accuracy T=0.25 (%)   25.8 ± 0.3   26.4 ± 0.3   50.6 ± 0.8
+Accuracy T=0.50 (%)   51.7 ± 0.3   52.4 ± 0.3   64.9 ± 0.3
+Accuracy T=1.00 (%)   84.4 ± 0.2   84.8 ± 0.2   87.0 ± 0.2
+Kappa T=0.50 (%)      21.0 ± 0.4   23.0 ± 0.6   44.5 ± 0.5
+Inputs (mean)                9.2          9.4         10.1
+H (mean)                       -          2.0            -
+log2 gamma (mean)              -            -        -0.08
+
+Table 3: SVM confusion matrix, T=0.5 (rows = actual)
+   3   4    5     6    7   8  9
+3  0   0    4    16    1   0  0
+4  0  19   60    83    1   0  0
+5  0   6  845   587   19   0  0
+6  0   5  243  1801  147   3  0
+7  0   0   18   400  454   7  0
+8  0   0    3    68   44  61  0
+9  0   0    0     3    2   0  0
+
+Table 3: SVM confusion matrix, T=1.0 (rows = actual)
+   3   4     5     6    7   8  9
+3  0   0     4    16    1   0  0
+4  0  38    41    83    1   0  0
+5  0   0  1342    96   19   0  0
+6  0   5    35  2132   23   3  0
+7  0   0    18   189  672   0  0
+8  0   0     3    68   26  78  0
+9  0   0     0     3    2   0  0
+
+Figure 4: SVM input importance (%)
+residual sugar          13.8
+free sulfur dioxide     12.5
+density                 12.3
+sulphates               10.7
+alcohol                  9.9
+citric acid              9.6
+total sulfur dioxide     8.1
+pH                       6.9
+volatile acidity         6.5
+fixed acidity            5.6
+chlorides                4.2
+
+

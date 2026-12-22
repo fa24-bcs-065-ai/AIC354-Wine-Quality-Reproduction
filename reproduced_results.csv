@@ -1,0 +1,89 @@
+Section,Dataset,Metric_Or_Feature,Model_Or_Threshold,Grade,Paper_Value,Paper_CI,Reproduced_Value,Reproduced_CI,Difference,Relative_Agreement_Pct,Correct_Count,Predicted_Total,Notes
+Table 2 Summary,Red Wine,MAD,MR,,0.5,0.0,0.51,0.0,0.01,98.0,,,No CI overlap (rounded +/-0.00)
+Table 2 Summary,Red Wine,MAD,NN,,0.51,0.0,0.5,0.0,-0.01,98.04,,,No CI overlap (rounded +/-0.00)
+Table 2 Summary,Red Wine,MAD,SVM,,0.46,0.0,0.45,0.0,-0.01,97.83,,,No CI overlap (rounded +/-0.00)
+Table 2 Summary,Red Wine,Accuracy T=0.25 (%),MR,,31.2,0.2,31.3,0.5,0.1,99.68,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=0.25 (%),NN,,31.1,0.7,32.3,0.6,1.2,96.14,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=0.25 (%),SVM,,43.2,0.6,44.2,0.6,1.0,97.69,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=0.50 (%),MR,,59.1,0.1,59.0,0.5,-0.1,99.83,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=0.50 (%),NN,,59.1,0.3,59.5,0.5,0.4,99.32,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=0.50 (%),SVM,,62.4,0.4,63.0,0.5,0.6,99.04,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=1.00 (%),MR,,88.6,0.1,88.6,0.3,0.0,100.0,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=1.00 (%),NN,,88.8,0.2,88.9,0.3,0.1,99.89,,,95% CI overlap
+Table 2 Summary,Red Wine,Accuracy T=1.00 (%),SVM,,89.0,0.2,88.6,0.4,-0.4,99.55,,,95% CI overlap
+Table 2 Summary,Red Wine,Kappa T=0.50 (%),MR,,32.2,0.3,32.0,0.7,-0.2,99.38,,,95% CI overlap
+Table 2 Summary,Red Wine,Kappa T=0.50 (%),NN,,32.5,0.6,33.3,0.8,0.8,97.54,,,95% CI overlap
+Table 2 Summary,Red Wine,Kappa T=0.50 (%),SVM,,38.7,0.7,39.8,0.9,1.1,97.16,,,95% CI overlap; paper 38.7% verified from p. 550 prose (32.5+6.2 pp)
+Table 2 Summary,Red Wine,Inputs (mean),MR,,9.2,,9.8,,0.6,,,,Model/feature selection summary
+Table 2 Summary,Red Wine,Inputs (mean),NN,,9.3,,9.8,,0.5,,,,Model/feature selection summary
+Table 2 Summary,Red Wine,Inputs (mean),SVM,,9.8,,10.3,,0.5,,,,Model/feature selection summary
+Table 2 Summary,Red Wine,H (mean),NN,,1.0,,1.8,,0.8,,,,Model/feature selection summary
+Table 2 Summary,Red Wine,log2 gamma (mean),SVM,,0.19,,-2.8,,-2.99,,,,Smoother RBF kernel selected in Python (log2 scale)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=0.50,3,,,0.0,,,,0,0,No predictions (omitted as empty in paper Table 3)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=0.50,4,20.0,,20.0,,0.0,,1,5,Column precision: 1/5 (total matrix sum=1599)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=0.50,5,67.5,,68.1,,0.6,,519,762,Column precision: 519/762 (total matrix sum=1599)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=0.50,6,57.7,,58.4,,0.7,,401,687,Column precision: 401/687 (total matrix sum=1599)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=0.50,7,58.6,,60.0,,1.4,,87,145,Column precision: 87/145 (total matrix sum=1599)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=0.50,8,0.0,,0.0,,0.0,,0,0,No predictions (0/0); paper had 0/1
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=1.00,3,,,0.0,,,,0,0,No predictions (omitted as empty in paper Table 3)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=1.00,4,93.8,,93.3,,-0.5,,14,15,Column precision: 14/15 (total matrix sum=1598)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=1.00,5,90.9,,90.9,,0.0,,642,706,Column precision: 642/706 (total matrix sum=1598)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=1.00,6,86.6,,86.0,,-0.6,,606,705,Column precision: 606/705 (total matrix sum=1598)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=1.00,7,90.2,,90.1,,-0.1,,154,171,Column precision: 154/171 (total matrix sum=1598)
+Table 3 SVM Precision (%),Red Wine,SVM Precision (%),SVM T=1.00,8,100.0,,100.0,,0.0,,1,1,Column precision: 1/1 (total matrix sum=1598)
+Figure 4 Input Importance,Red Wine,alcohol,SVM,,Rank 4,,19.7,,Rank +3,,,,Reproduced rank 1 vs paper Fig. 4 rank 4 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,sulphates,SVM,,Rank 1,,17.5,,Rank -1,,,,Reproduced rank 2 vs paper Fig. 4 rank 1 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,volatile acidity,SVM,,Rank 5,,14.7,,Rank +2,,,,Reproduced rank 3 vs paper Fig. 4 rank 5 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,citric acid,SVM,,Rank 11,,12.3,,Rank +7,,,,Reproduced rank 4 vs paper Fig. 4 rank 11 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,total sulfur dioxide,SVM,,Rank 3,,9.5,,Rank -2,,,,Reproduced rank 5 vs paper Fig. 4 rank 3 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,residual sugar,SVM,,Rank 8,,8.3,,Rank +2,,,,Reproduced rank 6 vs paper Fig. 4 rank 8 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,density,SVM,,Rank 10,,5.7,,Rank +3,,,,Reproduced rank 7 vs paper Fig. 4 rank 10 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,free sulfur dioxide,SVM,,Rank 6,,4.3,,Rank -2,,,,Reproduced rank 8 vs paper Fig. 4 rank 6 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,fixed acidity,SVM,,Rank 7,,3.1,,Rank -2,,,,Reproduced rank 9 vs paper Fig. 4 rank 7 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,pH,SVM,,Rank 2,,2.7,,Rank -8,,,,Reproduced rank 10 vs paper Fig. 4 rank 2 (sensitivity importance %)
+Figure 4 Input Importance,Red Wine,chlorides,SVM,,Rank 9,,2.1,,Rank -2,,,,Reproduced rank 11 vs paper Fig. 4 rank 9 (sensitivity importance %)
+Table 2 Summary,White Wine,MAD,MR,,0.59,0.0,0.59,0.0,0.0,100.0,,,95% CI overlap
+Table 2 Summary,White Wine,MAD,NN,,0.58,0.0,0.58,0.0,0.0,100.0,,,95% CI overlap
+Table 2 Summary,White Wine,MAD,SVM,,0.45,0.0,0.44,0.0,-0.01,97.78,,,No CI overlap (rounded +/-0.00)
+Table 2 Summary,White Wine,Accuracy T=0.25 (%),MR,,25.6,0.1,25.8,0.3,0.2,99.22,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=0.25 (%),NN,,26.5,0.3,26.4,0.3,-0.1,99.62,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=0.25 (%),SVM,,50.3,1.1,50.6,0.8,0.3,99.4,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=0.50 (%),MR,,51.7,0.1,51.7,0.3,0.0,100.0,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=0.50 (%),NN,,52.6,0.3,52.4,0.3,-0.2,99.62,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=0.50 (%),SVM,,64.6,0.4,64.9,0.3,0.3,99.54,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=1.00 (%),MR,,84.3,0.1,84.4,0.2,0.1,99.88,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=1.00 (%),NN,,84.7,0.1,84.8,0.2,0.1,99.88,,,95% CI overlap
+Table 2 Summary,White Wine,Accuracy T=1.00 (%),SVM,,86.8,0.2,87.0,0.2,0.2,99.77,,,95% CI overlap
+Table 2 Summary,White Wine,Kappa T=0.50 (%),MR,,20.9,0.1,21.0,0.4,0.1,99.52,,,95% CI overlap
+Table 2 Summary,White Wine,Kappa T=0.50 (%),NN,,23.5,0.6,23.0,0.6,-0.5,97.87,,,95% CI overlap
+Table 2 Summary,White Wine,Kappa T=0.50 (%),SVM,,43.9,0.4,44.5,0.5,0.6,98.63,,,95% CI overlap
+Table 2 Summary,White Wine,Inputs (mean),MR,,9.6,,9.2,,-0.4,,,,Model/feature selection summary
+Table 2 Summary,White Wine,Inputs (mean),NN,,9.3,,9.4,,0.1,,,,Model/feature selection summary
+Table 2 Summary,White Wine,Inputs (mean),SVM,,10.1,,10.1,,0.0,,,,Model/feature selection summary
+Table 2 Summary,White Wine,H (mean),NN,,2.1,,2.0,,-0.1,,,,Model/feature selection summary
+Table 2 Summary,White Wine,log2 gamma (mean),SVM,,1.55,,-0.08,,-1.63,,,,Smoother RBF kernel selected in Python (log2 scale)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,3,,,0.0,,,,0,0,No predictions (omitted as empty in paper Table 3)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,4,63.3,,63.3,,0.0,,19,30,Column precision: 19/30 (total matrix sum=4900)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,5,72.6,,72.0,,-0.6,,845,1173,Column precision: 845/1173 (total matrix sum=4900)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,6,60.3,,60.9,,0.6,,1801,2958,Column precision: 1801/2958 (total matrix sum=4900)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,7,67.8,,68.0,,0.2,,454,668,Column precision: 454/668 (total matrix sum=4900)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,8,85.5,,85.9,,0.4,,61,71,Column precision: 61/71 (total matrix sum=4900)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=0.50,9,,,0.0,,,,0,0,No predictions (omitted as empty in paper Table 3)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,3,,,0.0,,,,0,0,No predictions (omitted as empty in paper Table 3)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,4,90.0,,88.4,,-1.6,,38,43,Column precision: 38/43 (total matrix sum=4898)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,5,93.3,,93.0,,-0.3,,1342,1443,Column precision: 1342/1443 (total matrix sum=4898)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,6,81.9,,82.4,,0.5,,2132,2587,Column precision: 2132/2587 (total matrix sum=4898)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,7,90.3,,90.3,,0.0,,672,744,Column precision: 672/744 (total matrix sum=4898)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,8,96.2,,96.3,,0.1,,78,81,Column precision: 78/81 (total matrix sum=4898)
+Table 3 SVM Precision (%),White Wine,SVM Precision (%),SVM T=1.00,9,,,0.0,,,,0,0,No predictions (omitted as empty in paper Table 3)
+Figure 4 Input Importance,White Wine,residual sugar,SVM,,Rank 3,,13.8,,Rank +2,,,,Reproduced rank 1 vs paper Fig. 4 rank 3 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,free sulfur dioxide,SVM,,Rank 6,,12.5,,Rank +4,,,,Reproduced rank 2 vs paper Fig. 4 rank 6 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,density,SVM,,Rank 8,,12.3,,Rank +5,,,,Reproduced rank 3 vs paper Fig. 4 rank 8 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,sulphates,SVM,,Rank 1,,10.7,,Rank -3,,,,Reproduced rank 4 vs paper Fig. 4 rank 1 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,alcohol,SVM,,Rank 2,,9.9,,Rank -3,,,,Reproduced rank 5 vs paper Fig. 4 rank 2 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,citric acid,SVM,,Rank 4,,9.6,,Rank -2,,,,Reproduced rank 6 vs paper Fig. 4 rank 4 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,total sulfur dioxide,SVM,,Rank 5,,8.1,,Rank -2,,,,Reproduced rank 7 vs paper Fig. 4 rank 5 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,pH,SVM,,Rank 9,,6.9,,Rank +1,,,,Reproduced rank 8 vs paper Fig. 4 rank 9 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,volatile acidity,SVM,,Rank 7,,6.5,,Rank -2,,,,Reproduced rank 9 vs paper Fig. 4 rank 7 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,fixed acidity,SVM,,Rank 11,,5.6,,Rank +1,,,,Reproduced rank 10 vs paper Fig. 4 rank 11 (sensitivity importance %)
+Figure 4 Input Importance,White Wine,chlorides,SVM,,Rank 10,,4.2,,Rank -1,,,,Reproduced rank 11 vs paper Fig. 4 rank 10 (sensitivity importance %)
