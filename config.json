@@ -1,0 +1,50 @@
+{
+  "project": "AIC354 Wine Quality Reproduction (Cortez et al., 2009)",
+  "random_seed": 42,
+  "datasets": {
+    "red": {
+      "filename": "winequality-red.csv",
+      "rows": 1599,
+      "delimiter": ";",
+      "target": "quality"
+    },
+    "white": {
+      "filename": "winequality-white.csv",
+      "rows": 4898,
+      "delimiter": ";",
+      "target": "quality"
+    },
+    "source_url": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+    "doi": "https://doi.org/10.24432/C56S3T",
+    "license": "CC BY 4.0"
+  },
+  "preprocessing": {
+    "scaler": "StandardScaler (Z-score)",
+    "fit_scope": "training_folds_only"
+  },
+  "cross_validation": {
+    "n_repeats": 20,
+    "n_folds": 5,
+    "total_runs": 100,
+    "inner_split": "2/3 study, 1/3 validation"
+  },
+  "models": {
+    "multiple_regression": "MR baseline",
+    "neural_network": {
+      "hidden_neurons_grid": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    },
+    "svr": {
+      "kernel": "rbf",
+      "gamma_range": "2^3 down to 2^-15"
+    }
+  },
+  "feature_selection": {
+    "method": "sensitivity_guided_backward_selection",
+    "sensitivity_steps": 5
+  },
+  "metrics": {
+    "mad": true,
+    "tolerance_accuracy_T": [0.25, 0.50, 1.00],
+    "kappa_tolerance_T": 0.50
+  }
+}
